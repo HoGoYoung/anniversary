@@ -1,0 +1,224 @@
+:root{--ink:#70535c;--rose:#b97a8e;--muted:#ad929a;--paper:#fffaf7}*{box-sizing:border-box}body{margin:0;background:#f9eeed;color:var(--ink);font-family:'Microsoft YaHei',sans-serif;min-height:100svh;background-image:radial-gradient(ellipse at 50% 43%,#fffaf8 0%,#f8e9e8 72%)}button,a,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--rose);outline-offset:6px}header{height:100px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;font-size:11px;letter-spacing:2px}header a{text-decoration:none;color:var(--ink);font-family:Georgia,serif;font-size:24px}header a span{font:10px 'Microsoft YaHei';letter-spacing:3px;margin-left:20px}.date{color:var(--muted)}#motion{border:1px solid #ddc4c9;border-radius:30px;padding:10px 16px;background:transparent;color:var(--ink);font-size:11px}.grain{position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.2' filter='url(%23n)'/%3E%3C/svg%3E")}main{min-height:calc(100svh - 175px);display:grid;place-items:center;padding:25px 24px 50px}.scene{text-align:center;width:min(100%,1000px);animation:arrive 1.1s ease both}.eyebrow{font:11px Georgia,serif;letter-spacing:5px;color:var(--rose);margin-bottom:22px}h1{font-family:'Songti SC','SimSun',serif;font-weight:400;font-size:clamp(30px,4.2vw,53px);letter-spacing:6px;margin:16px 0 20px;line-height:1.5}h1 em{font-family:Georgia;font-size:.65em;color:var(--rose);font-weight:400}p{font-size:13px;line-height:2.1;letter-spacing:2px;color:#a1858d}.next{border:0;background:#b77c8e;color:white;padding:14px 30px;border-radius:30px;font-size:12px;letter-spacing:2px;margin-top:24px;box-shadow:0 8px 25px #bd8a8e20}.next:hover{background:#a66d80}.back{border:0;background:transparent;color:var(--muted);font-size:12px;margin-right:15px}footer{display:flex;align-items:center;justify-content:space-between;padding:15px 6vw 30px;gap:12px;font-size:10px;letter-spacing:2px;color:var(--muted)}#dots{display:flex;gap:13px}#dots button{border:0;width:6px;height:6px;padding:0;border-radius:100%;background:#dac4c8}#dots button.active{background:var(--rose);box-shadow:0 0 0 4px #b97a8e13}.gift{position:relative;width:240px;height:250px;margin:40px auto 20px;display:block;background:transparent;border:0;animation:float 5s ease-in-out infinite}.box{position:absolute;left:30px;top:91px;width:180px;height:135px;background:linear-gradient(110deg,#efd0d2,#dba9b5);border-radius:4px;box-shadow:15px 24px 35px #b1808320}.box:after{content:'';position:absolute;left:74px;width:32px;height:100%;background:#fff0dc}.lid{position:absolute;left:20px;top:70px;width:200px;height:35px;background:#f2d3d5;border-radius:4px;box-shadow:0 4px 6px #a8777e13;transition:transform 1s,opacity 1s;z-index:2}.lid:before,.lid:after{content:'';position:absolute;bottom:28px;width:65px;height:40px;border:9px solid #ebc8a5;border-radius:60% 60% 10% 60%;left:38px;transform:rotate(20deg)}.lid:after{left:95px;transform:scaleX(-1) rotate(20deg)}.tag{position:absolute;top:128px;left:140px;background:#fff9ed;padding:15px 9px;transform:rotate(12deg);z-index:3;font:italic 13px Georgia;color:#b88b86}.gift.open .lid{transform:translateY(-100px) rotate(-17deg);opacity:0}.hint{font-size:10px;letter-spacing:3px;color:#b28d97}.spark{position:absolute;font:22px Georgia;color:#cfa6a9}.s1{left:0;top:55px}.s2{right:-20px;top:140px}.tiny{font:italic 17px Georgia;color:#ba8e99;margin:25px}.counter{display:flex;justify-content:center;gap:30px;margin:40px 0}.counter b{display:block;font:clamp(30px,5vw,62px) Georgia;color:#b47c8a;font-weight:400;font-variant-numeric:tabular-nums}.counter small{font-size:10px;letter-spacing:3px;color:var(--muted)}.cards{display:flex;justify-content:center;gap:25px;margin:35px auto;max-width:780px}.polaroid{width:210px;padding:12px 12px 30px;background:#fffdf9;box-shadow:0 9px 25px #95687013;transform:rotate(-5deg)}.polaroid:nth-child(2){transform:rotate(4deg);margin-top:20px}.polaroid:nth-child(3){transform:rotate(-2deg)}.photo{aspect-ratio:4/5;background:#f0e6e3;display:grid;place-items:center;color:#c6aaa9;font:26px Georgia}.caption{font-size:11px;letter-spacing:2px;margin-top:18px;color:#a58c8f}.envelope{position:relative;width:300px;height:175px;border:0;background:#e9c7c9;margin:55px auto 20px;box-shadow:0 14px 35px #9c6a7515;display:block}.envelope:after{content:'';position:absolute;inset:0;clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);background:#f1d5d4}.envelope .peek{position:absolute;left:25px;right:25px;top:-30px;background:#fffaf1;height:150px;padding:25px;color:#aa7d86;font-family:serif;transform:rotate(-3deg)}.seal{position:absolute;z-index:2;left:128px;top:75px;border-radius:100%;background:#ba8090;color:#fff1eb;width:44px;height:44px;display:grid;place-items:center}.letter{background:#fffaf2;padding:30px 40px;text-align:left;max-width:540px;margin:25px auto;box-shadow:0 10px 40px #98646d0b}.letter p{color:#8d717a;letter-spacing:1px;white-space:pre-line}.note{background:#fff2cb;max-width:430px;margin:30px auto 10px;padding:25px;transform:rotate(-2deg);box-shadow:5px 12px 25px #927f6d16;position:relative}.note:before{content:'';position:absolute;width:95px;height:24px;background:#dfb7bd80;top:-12px;left:40%;transform:rotate(3deg)}textarea{border:0;resize:vertical;background:transparent;width:100%;min-height:180px;color:#86725e;font-size:14px;line-height:2;outline:none}.heart{position:relative;width:min(85vw,550px);height:340px;margin:25px auto}.heart-card{position:absolute;width:40px;height:49px;background:#fffdf7;padding:4px;box-shadow:0 3px 10px #815b6615;animation:gather 5s cubic-bezier(.2,.6,.3,1) both;animation-delay:var(--delay);transform:translate(-50%,-50%) rotate(var(--r))}.heart-card:after{content:'';display:block;height:34px;background:#e8c9cc}.paused *{animation-play-state:paused!important}.finish{font:italic 22px Georgia;color:var(--rose)}@keyframes float{50%{transform:translateY(-10px)}}@keyframes arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes gather{from{opacity:0;transform:translate(var(--x),var(--y)) rotate(80deg)}to{opacity:1;transform:translate(-50%,-50%) rotate(var(--r))}}@media(max-width:600px){header{padding:0 22px;height:80px}header a span,.date{display:none}main{min-height:calc(100svh - 160px)}footer>span:first-child{display:none}h1{letter-spacing:3px}.counter{gap:18px}.cards{gap:12px}.polaroid{padding:7px 7px 20px;width:31%}.cards.single .polaroid{width:210px}.caption{font-size:9px;letter-spacing:0}.heart{height:300px}.heart-card{width:28px;height:36px}.heart-card:after{height:24px}.letter{padding:22px}.eyebrow{letter-spacing:3px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Large foreground memories recede in three waves into a translucent filled heart. */
+body{overflow-x:clip}
+.heart{width:min(85vw,580px);height:auto;aspect-ratio:1.08;margin:40px auto 24px;isolation:isolate;pointer-events:none}
+.heart-card{width:6.2%;height:auto;aspect-ratio:4/5;padding:3px 3px 7px;background:#fffaf5;border-radius:1px;box-shadow:0 3px 12px #99707d20;opacity:var(--alpha);filter:blur(var(--soft));transform:translate(-50%,-50%) rotate(var(--r));animation:memory-arrive 6.8s cubic-bezier(.22,.58,.28,1) both;animation-delay:var(--delay)}
+.heart-card:after{display:none}
+.memory-photo{display:block;width:100%;height:100%;background:linear-gradient(145deg,#f5e5e2,var(--tint));border:1px solid #ffffff50}
+.heart-replay{display:block;margin:5px auto 22px;padding:10px;position:relative;z-index:2}
+@keyframes memory-arrive{0%{opacity:0;filter:blur(0);transform:translate(calc(-50% + var(--sx)),calc(-50% + var(--sy))) scale(2.2) rotate(var(--turn))}12%{opacity:.95;filter:blur(0)}42%{opacity:.82;filter:blur(.1px)}100%{opacity:var(--alpha);filter:blur(var(--soft));transform:translate(-50%,-50%) scale(1) rotate(var(--r))}}
+@media(max-width:600px){.heart{margin:55px auto 35px}.heart-card{padding:2px 2px 5px}}
+@media(prefers-reduced-motion:reduce){.heart-card{animation:none!important}}
+
+/* Aligned mosaic: small consistent gutters, no rotation or crisscrossing. */
+.heart-card{width:6.4%;box-shadow:0 2px 5px #99707d12;animation-duration:5.8s}
+
+/* Trace the perimeter first, then fill its interior with mixed photo formats. */
+.heart-card{height:auto;padding:2px;animation-duration:2.2s;box-shadow:0 2px 6px #99707d18}
+.heart-card.portrait{width:4.6%;aspect-ratio:9/16}
+.heart-card.landscape{width:7.3%;aspect-ratio:16/9}
+.memory-photo{position:absolute;inset:2px;width:auto;height:auto;border:0}
+@media(max-width:600px){.heart-card{padding:1px}.memory-photo{inset:1px}}
+
+/* Reference-style tightly packed stepped heart. All cells share one grid. */
+.heart{width:min(85vw,600px);aspect-ratio:1.12;margin:35px auto 25px}
+.heart-card.mosaic-tile{left:calc(var(--col)*100%/11);top:calc(var(--row)*100%/11);width:calc(100%/11 - 2px);height:calc(100%/11 - 2px);aspect-ratio:auto;padding:0;border:0;border-radius:0;box-shadow:none;filter:none;opacity:1;transform:none;animation:tile-reveal 1s ease-out both;animation-delay:var(--delay)}
+.mosaic-tile .memory-photo{inset:0;width:100%;height:100%;border:0;background:linear-gradient(145deg,color-mix(in srgb,var(--tint),white 15%),var(--tint))}
+@keyframes tile-reveal{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@media(max-width:600px){.heart-card.mosaic-tile{width:calc(100%/11 - 1px);height:calc(100%/11 - 1px)}}
+@media(prefers-reduced-motion:reduce){.heart-card.mosaic-tile{animation:none}}
+
+/* Mixed photo formats share the same grid boundaries. */
+.mosaic-tile{display:grid;gap:2px;background:transparent}
+.mosaic-tile.single{grid-template-columns:1fr}
+.mosaic-tile.vertical{grid-template-columns:1fr 1fr}
+.mosaic-tile.horizontal{grid-template-rows:1fr 1fr}
+.mosaic-tile .memory-photo{position:relative;inset:auto;min-width:0;min-height:0;width:100%;height:100%}
+@media(max-width:600px){.mosaic-tile{gap:1px}}
+
+/* Exact aspect ratios, solved per row instead of splitting uniform cells. */
+.heart-card.ratio-tile{position:absolute;aspect-ratio:auto;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;filter:none;opacity:1;transform:none;animation:tile-reveal 1s ease-out both;animation-delay:var(--delay)}
+.ratio-tile .memory-photo{position:absolute;inset:0;width:100%;height:100%;border:0;background:linear-gradient(145deg,color-mix(in srgb,var(--tint),white 12%),var(--tint))}
+@media(prefers-reduced-motion:reduce){.heart-card.ratio-tile{animation:none}}
+/* Two travel destinations and a spacious photo/story overlay. */
+.travel-cards{gap:55px;margin:45px auto 65px}
+.travel-card{border:0;width:260px;color:inherit;transition:transform .4s,box-shadow .4s}
+.travel-card:hover{transform:translateY(-5px) rotate(0);box-shadow:0 14px 35px #95687023}
+.travel-card .caption{font-size:15px;letter-spacing:3px}
+.trip-dialog{border:1px solid #ead4d5;border-radius:8px;background:#fffaf5;color:var(--ink);padding:35px;width:min(880px,92vw);max-height:88svh;overflow:auto;box-shadow:0 25px 100px #79505b35}
+.trip-dialog[open]{animation:trip-open .55s ease both}
+.trip-dialog::backdrop{background:#5a3c4966;backdrop-filter:blur(6px)}
+.dialog-close{position:absolute;top:9px;right:13px;border:0;background:transparent;color:var(--rose);font-size:26px;padding:4px 10px;z-index:1}
+.trip-layout{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.trip-photo{aspect-ratio:3/4;background:#efdfde;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:25px;color:#bd959e}
+.trip-photo span{font:45px Georgia}.trip-photo small{font-size:11px;letter-spacing:2px}
+.trip-copy{text-align:left}.trip-copy h2{font:30px 'SimSun',serif;letter-spacing:4px;font-weight:400}.trip-copy p{white-space:pre-line;letter-spacing:1px}
+#mail.opening-letter .envelope{animation:envelope-away .65s ease forwards}
+#mail.opening-letter .peek{transition:transform .65s ease;transform:translateY(-65px) rotate(0deg)}
+#mail.opening-letter>p{animation:envelope-away .4s ease forwards}
+.letter.lined-letter{background:#fffaf2;padding:36px 38px;border:1px solid #eadbd2;box-shadow:0 12px 40px #98646d14;animation:letter-unfold 1.2s cubic-bezier(.2,.65,.3,1) both;transform-origin:top center}
+.lined-letter p{margin:0;padding:0 8px;line-height:32px;font-size:14px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 30px,#d8b9b633 30px,#d8b9b633 31px,transparent 31px,transparent 32px);color:#8d717a}
+@keyframes trip-open{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes envelope-away{to{opacity:0;transform:translateY(20px)}}
+@keyframes letter-unfold{from{opacity:0;clip-path:inset(0 0 80% 0);transform:translateY(28px) scale(.94)}to{opacity:1;clip-path:inset(0);transform:none}}
+@media(max-width:600px){.travel-cards{gap:20px}.travel-card{width:44%;padding:9px 9px 25px}.travel-card .caption{font-size:12px;letter-spacing:1px}.trip-dialog{padding:35px 22px 25px}.trip-layout{grid-template-columns:1fr;gap:15px}.trip-photo{aspect-ratio:4/3}.trip-copy h2{font-size:25px}.letter.lined-letter{padding:25px 17px}}
+/* Quiet tactile feedback and the camera chapter. */
+.click-ripple{position:fixed;width:16px;height:16px;border:1px solid #bb7d91aa;background:#e9b6c84d;border-radius:50%;pointer-events:none;z-index:9999;animation:click-bloom .6s ease-out both}
+@keyframes click-bloom{from{opacity:.8;transform:translate(-50%,-50%) scale(.4)}to{opacity:0;transform:translate(-50%,-50%) scale(3)}}
+.camera{display:block;position:relative;width:240px;height:155px;margin:75px auto 35px;border:3px solid #dab3bd;border-radius:22px;background:linear-gradient(#f8e3e4 0 28%,#d5a9b4 28% 78%,#efcfd6 78%);box-shadow:0 15px 35px #9b687d20;transition:transform .3s}
+.camera:hover{transform:translateY(-4px)}.camera-top{position:absolute;width:65px;height:23px;background:#eac9ce;top:-24px;left:22px;border-radius:8px 8px 0 0}.camera-lens{position:absolute;width:100px;height:100px;border:10px solid #f6dfe2;box-shadow:0 0 0 4px #bd8f9c,inset 0 0 0 8px #9d7e91;left:67px;top:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e9dae4 0 8%,#876a80 12%,#54475f 65%)}.camera-flash{position:absolute;right:16px;top:10px;width:35px;height:19px;background:#fff5e9;border:2px solid #d7b3bc;border-radius:4px}.camera-brand{position:absolute;bottom:6px;left:16px;color:#a57988;font:9px Georgia;letter-spacing:2px}.taking-photo .camera-flash{box-shadow:0 0 35px 15px #fff9ed}.shutter-glow{position:fixed;inset:0;background:#fffaf2;pointer-events:none;z-index:100;animation:shutter .65s ease-out both}@keyframes shutter{0%{opacity:0}18%{opacity:.6}100%{opacity:0}}
+.camera-album{max-width:820px;margin:25px auto 0;animation:arrive 1s ease both}.album-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:15px max(20px,calc((100% - 300px)/2)) 25px;scrollbar-width:none;cursor:grab;touch-action:pan-x pan-y;overscroll-behavior-x:contain}.album-track::-webkit-scrollbar{display:none}.album-photo{flex:0 0 300px;margin:0;background:#fffaf6;padding:12px 12px 22px;box-shadow:0 7px 20px #986a7b18;scroll-snap-align:center;user-select:none}.album-placeholder{height:300px;background:#ecdadd;display:grid;place-items:center;color:#c399a8;font:32px Georgia}.album-photo:nth-child(even) .album-placeholder{background:#e8d6d3}.album-photo figcaption{font-size:12px;letter-spacing:2px;color:#a4828e;margin-top:18px}.album-controls{display:flex;justify-content:center;align-items:center;gap:28px;font:12px Georgia;color:var(--rose)}.album-controls button{border:1px solid #dcbec7;border-radius:50%;width:40px;height:40px;background:transparent;color:var(--rose)}.album-controls button:disabled{opacity:.3;cursor:default}.album-hint{font-size:11px}.album-track.dragging{scroll-snap-type:none;cursor:grabbing}.album-track:focus-visible{outline:1px solid #dcbec7;outline-offset:3px}
+@media(max-width:600px){.album-photo{flex-basis:240px}.album-placeholder{height:270px}.album-track{padding-left:calc((100% - 240px)/2);padding-right:calc((100% - 240px)/2)}}
+@media(prefers-reduced-motion:reduce){.shutter-glow{display:none}.click-ripple{animation:none;transform:translate(-50%,-50%);opacity:.5}}
+
+/* A soft white bloom spreads from the gift, then reveals the next chapter. */
+.gift-reveal{position:fixed;pointer-events:none;z-index:1000;border-radius:50%;background:radial-gradient(circle,white 0%,white 48%,rgba(255,255,255,.65) 68%,rgba(255,255,255,.18) 86%,transparent 100%);filter:blur(32px);transform-origin:center;will-change:transform,opacity}
+
+/* Lid lift and white bloom reach the chapter change together. */
+.gift .lid{transition-duration:.42s}
+/* Keep the finale at the same visual scale as the preceding chapters. */
+.heart{width:min(76vw,460px);margin:24px auto 18px}
+@media(max-width:600px){.heart{width:min(76vw,360px);margin:28px auto 20px}}
+/* Compact finale: wider mosaic and space reserved for the replay action. */
+main.finale-stage{padding-top:10px;padding-bottom:18px}
+.finale-stage .eyebrow{margin-bottom:10px}
+.finale-stage h1{margin:8px 0 10px;font-size:clamp(26px,3.5vw,44px)}
+.finale-stage .scene>p{margin:8px 0}
+.finale-stage .heart{width:min(78vw,450px,max(200px,calc((100svh - 380px)*var(--heart-ratio))));margin:16px auto 10px}
+.finale-stage .heart-replay{margin:0 auto 10px;padding:6px}
+.finale-stage .finish{font-size:19px}
+.finale-stage .next{margin-top:15px;padding:12px 26px}
+@media(max-width:600px){.finale-stage .heart{margin:14px auto 10px}.finale-stage h1{font-size:27px}}
+/* Original travel photos, kept in the supplied sequence and natural proportions. */
+.travel-card .photo{overflow:hidden;position:relative}
+.trip-cover{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.trip-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.trip-photo.trip-gallery{display:block;aspect-ratio:auto;height:min(62svh,610px);overflow-y:auto;overscroll-behavior:contain;padding:12px;background:#f1e5e3;scrollbar-width:thin;scrollbar-color:#c49aa7 transparent;scroll-behavior:smooth}
+.trip-gallery-item{margin:0 0 16px;background:#fffbf8;padding:7px;animation:arrive .65s ease both;animation-delay:var(--photo-delay)}
+.trip-gallery-item:last-child{margin-bottom:0}
+.trip-gallery-item img{display:block;width:100%;height:auto}
+.trip-gallery-item figcaption{padding:10px 3px 5px;color:#a78390;font-size:11px;letter-spacing:2px;text-align:center}
+.trip-gallery:focus-visible{outline:2px solid #c49aa7;outline-offset:3px}
+@media(max-width:600px){.trip-layout{grid-template-columns:1fr}.trip-photo.trip-gallery{height:49svh;padding:9px}.trip-gallery-item{margin-bottom:12px}}
+/* Let the cover define its own frame height instead of cropping to 4:5. */
+.travel-card .photo:has(.trip-cover){display:block;aspect-ratio:auto}
+.travel-card .trip-cover{position:static;width:100%;height:auto;object-fit:contain}
+.travel-cards{align-items:flex-start}
+/* Four compact photo spreads, with a narrow writing margin. */
+.trip-dialog.trip-book{width:min(1120px,94vw);padding:38px 28px 18px;overflow:auto}
+.book-spread{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(210px,1fr);gap:25px;align-items:center;backface-visibility:hidden}
+.book-photos{height:min(58svh,530px);display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-width:0}
+.book-photos figure{margin:0;min-height:0;min-width:0;background:#f0e6e3;padding:5px;box-shadow:0 3px 12px #906a7910}
+.book-photos img{display:block;width:100%;height:100%;object-fit:contain}
+.book-photos.single-photo{grid-template-columns:1fr;grid-template-rows:1fr}
+.book-copy{border-left:1px solid #e8d4d6;padding-left:24px;text-align:left}
+.book-copy .eyebrow{font-size:9px;letter-spacing:2px;margin-bottom:16px}
+.book-copy h2{font:24px 'SimSun',serif;line-height:1.6;margin:0 0 20px;letter-spacing:2px}
+.book-copy p{white-space:pre-line;font-size:12px;line-height:2.2;letter-spacing:.5px;margin:0}
+.book-controls{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:18px;color:var(--rose);font:12px Georgia}
+.book-controls button{width:38px;height:34px;border:1px solid #dec0c8;background:transparent;border-radius:20px;color:var(--rose)}
+.book-controls button:disabled{opacity:.3;cursor:default}
+@media(max-width:700px){.trip-dialog.trip-book{padding:36px 16px 16px}.book-spread{grid-template-columns:1fr;gap:16px}.book-photos{height:40svh;gap:6px}.book-copy{padding:0;border:0}.book-copy .eyebrow{margin-bottom:5px}.book-copy h2{font-size:20px;margin-bottom:8px}.book-copy p{font-size:11px;line-height:1.7}.book-controls{margin-top:12px}}
+/* Larger original-ratio cover and full-width album navigation. */
+.travel-card.xunliao-cover-card{width:350px;flex-shrink:0}
+.trip-book .book-controls{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;margin:20px -28px -18px;border-top:1px solid #ead9dc;min-height:64px}
+.trip-book .book-controls button{width:100%;height:64px;border:0;border-radius:0;padding:0 30px;transition:background .2s;font-size:20px}
+.trip-book #book-prev{text-align:left;border-right:0}
+.trip-book #book-next{text-align:right}
+.trip-book .book-controls button:not(:disabled):hover{background:transparent}
+.trip-book .book-controls span{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+@media(max-width:600px){.travel-card.xunliao-cover-card{width:54%;flex-shrink:1}.travel-cards{gap:16px}}
+@media(max-width:700px){.trip-book .book-controls{margin:16px -16px -16px;min-height:60px}.trip-book .book-controls button{height:60px;padding:0 22px}}
+
+/* Night market and fireworks share the left block; food follows its original formats. */
+.book-photos.five-photos{width:min(100%,calc(58svh * 1.55));height:auto;aspect-ratio:1.55;justify-self:center;grid-template-columns:1fr 1fr 1fr 1fr;grid-template-rows:.46fr .54fr;gap:8px}
+.book-photos.five-photos figure:nth-child(1){grid-column:1 / 3;grid-row:1}
+.book-photos.five-photos figure:nth-child(5){grid-column:1 / 3;grid-row:2}
+.book-photos.five-photos figure:nth-child(2){grid-column:3 / 5;grid-row:1}
+.book-photos.five-photos figure:nth-child(3){grid-column:3;grid-row:2}
+.book-photos.five-photos figure:nth-child(4){grid-column:4;grid-row:2}
+.book-photos.five-photos figure{padding:3px;background:#f2e9e5}
+@media(max-width:700px){.book-photos.five-photos{width:100%;height:auto;gap:5px}.book-photos.five-photos figure{padding:2px}}
+/* Match the third spread's outer dimensions to every other album page. */
+.book-photos.five-photos{width:100%;height:min(58svh,530px);aspect-ratio:auto;justify-self:stretch}
+@media(max-width:700px){.book-photos.five-photos{width:100%;height:40svh;aspect-ratio:auto}}
+
+/* Changsha spreads retain the shared album dimensions. */
+.book-photos.three-photos figure:first-child{grid-row:1 / 3}
+.book-photos.two-photos{grid-template-rows:1fr;align-items:stretch}
+
+/* Stacked Changsha portraits with a more generous text column. */
+.book-spread.couple-spread{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.couple-spread .book-photos.two-photos{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+.couple-spread .book-copy{padding-left:36px}
+@media(max-width:700px){.book-spread.couple-spread{grid-template-columns:1fr}.couple-spread .book-copy{padding-left:0}.couple-spread .book-photos.two-photos{height:60svh}}
+
+/* Vertical photo journal, with room for a note beside each photo. */
+.camera-album{max-width:900px}
+.album-track{display:flex;flex-direction:column;height:clamp(280px,48svh,420px);gap:20px;overflow-x:hidden;overflow-y:auto;scroll-snap-type:y mandatory;padding:10px 14px;overscroll-behavior-y:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#dcbec7 transparent}
+.album-track::-webkit-scrollbar{display:block;width:5px}
+.album-track::-webkit-scrollbar-thumb{background:#dcbec7;border-radius:5px}
+.album-photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;flex:0 0 calc(100% - 20px);min-height:0;box-sizing:border-box;padding:14px;margin:0;scroll-snap-align:start}
+.album-placeholder{height:100%;min-height:0}
+.album-photo .album-writing{margin:0;padding:18px 8px;text-align:left;display:flex;flex-direction:column;min-width:0}
+.album-writing>span{font-size:11px;line-height:1.8}
+.album-note{flex:1;min-height:80px}
+@media(max-width:600px){.album-track{padding:10px 8px;height:clamp(260px,44svh,360px)}.album-photo{flex-basis:calc(100% - 20px);grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px;padding:10px}.album-placeholder{height:100%}.album-photo .album-writing{padding:12px 0}.album-writing>span{font-size:10px;letter-spacing:1px}}
+
+/* Free scrolling preserves the position between adjacent photos. */
+.camera-album .album-track{scroll-snap-type:none;scroll-behavior:auto;-webkit-overflow-scrolling:touch}
+.camera-album .album-photo{scroll-snap-align:none}
+
+/* Keep the stationery bounded while its contents scroll freely. */
+.letter.lined-letter{height:clamp(220px,42svh,380px);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#d4b6bd transparent;-webkit-overflow-scrolling:touch}
+.letter.lined-letter::-webkit-scrollbar{width:5px}
+.letter.lined-letter::-webkit-scrollbar-thumb{background:#d4b6bd;border-radius:5px}
+.letter.lined-letter:focus-visible{outline:1px solid #b97a8e;outline-offset:4px}
+
+.album-image-frame{min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#f5ece9}
+.album-image-frame img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+
+.album-image-group{display:grid;min-width:0;min-height:0;height:100%;gap:10px;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.album-image-group.side-by-side{grid-template-columns:repeat(2,minmax(0,1fr))}
+.album-image-group.stacked{grid-template-rows:repeat(2,minmax(0,1fr))}
+
+.album-photo .album-writing{justify-content:center}
+.album-writing>.album-note-title{font-family:'SimSun',serif;font-size:20px;line-height:1.8;letter-spacing:2px;color:#986777}
+.album-writing .album-note{flex:0;min-height:0;margin-top:22px;white-space:pre-line;font-size:13px;line-height:2.3;letter-spacing:1px;color:#a1858d}
+@media(max-width:600px){.album-writing>.album-note-title{font-size:16px;letter-spacing:1px}.album-writing .album-note{font-size:11px;line-height:2;margin-top:14px}}
+
+/* Lid and glow are driven by the same animation clock. */
+.gift.open{animation-play-state:paused}
+.gift.open .lid{transition:none}
+
+.ratio-tile .memory-photo img{display:block;width:100%;height:100%;object-fit:contain}
+
+/* Five everyday memories, in reading order. */
+.moments-gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:start;margin:40px auto 25px;width:100%}
+.moment-card{margin:0;padding:9px 9px 18px;background:#fffaf6;box-shadow:0 7px 22px #95687014}
+.moment-card img{display:block;width:100%;height:auto}
+.moment-card figcaption{margin:16px 3px 0;font-size:12px;line-height:1.9;letter-spacing:1px;color:#94717e;text-wrap:pretty}
+@media(max-width:760px){.moments-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.moment-card:last-child{grid-column:1/-1;width:calc(50% - 9px);justify-self:center}}
+@media(max-width:420px){.moment-card{padding:7px 7px 14px}.moment-card figcaption{font-size:11px;letter-spacing:0}}
+
+/* A loosely arranged album: three memories above, two nestled below. */
+.moments-gallery{grid-template-columns:repeat(6,minmax(0,1fr));gap:25px 36px;max-width:800px;margin:32px auto 30px;padding:8px 14px 16px;align-items:start}
+.moment-card{grid-column:span 2;position:relative;transform:rotate(-3deg)}
+.moment-card:nth-child(2){margin-top:30px;transform:rotate(2deg)}
+.moment-card:nth-child(3){margin-top:8px;transform:rotate(-2deg)}
+.moment-card:nth-child(4){grid-column:2/span 2;transform:rotate(2.5deg)}
+.moment-card:nth-child(5){grid-column:4/span 2;margin-top:24px;transform:rotate(-2.5deg);width:auto;justify-self:stretch}
+@media(max-width:600px){.moments-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px;padding:8px;margin-top:24px}.moment-card{grid-column:auto}.moment-card:nth-child(4){grid-column:auto;margin-top:26px}.moment-card:nth-child(5){grid-column:1/-1;width:60%;justify-self:center;margin-top:4px}.moment-card:nth-child(2){margin-top:32px}}
+
+body > header{justify-content:center}
+
+
+/* The inner letter is the mobile reading surface; stationery stays still. */
+.letter.lined-letter{position:relative;height:clamp(280px,52svh,480px);height:clamp(280px,52dvh,480px);padding:22px 12px 12px 22px;overflow:hidden;display:flex;flex-direction:column;touch-action:pan-y;animation-fill-mode:backwards}
+.letter-scroll{position:relative;flex:1 1 auto;min-height:0;width:100%;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;touch-action:pan-y pinch-zoom;-webkit-overflow-scrolling:touch;padding:6px 32px 22px 0;scrollbar-width:thin;scrollbar-color:#bc8b9b transparent;outline:none}
+.letter-scroll p{font-size:16px;line-height:32px}.letter-scroll:focus-visible{outline:1px solid #b97a8e;outline-offset:-2px}
+.letter-swipe-zone{position:absolute;right:9px;top:26px;bottom:64px;width:25px;display:flex;align-items:center;justify-content:center;gap:9px;flex-direction:column;touch-action:none;user-select:none;cursor:ns-resize;border-left:1px solid #e5d2d5;color:#a27685}
+.letter-swipe-zone span{writing-mode:vertical-rl;font-size:11px;letter-spacing:3px}.letter-swipe-zone i{height:35px;width:3px;border-radius:4px;background:#d4b6bd}
+.letter-reading-controls{display:flex;flex:none;align-items:center;justify-content:space-between;gap:7px;border-top:1px solid #e5d2d5;margin-top:8px;padding:10px 3px 0;color:#9c7884}.letter-reading-controls button{background:#f2e2e6;border:1px solid #dcc1ca;border-radius:18px;padding:8px 12px;color:#825766;font-size:12px;min-height:38px}.letter-reading-controls button:disabled{opacity:.4}.letter-progress{font-size:11px;text-align:center;letter-spacing:0}
+@media(max-width:600px){.letter.lined-letter{padding:17px 9px 10px 17px;height:55svh;height:55dvh;min-height:270px}.letter-scroll{padding-right:31px}.letter-scroll p{padding:0 4px;font-size:15px;letter-spacing:.5px}.letter-reading-controls button{padding:8px 10px}.letter-progress{font-size:10px}}
